@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Staff Dashboard | Smart Canteen</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-utensils"></i>
+<span>Smart Canteen</span>
+</div>
+
+<nav>
+
+<a href="staff.html">Dashboard</a>
+
+<a href="staff-menu.html">Manage Menu</a>
+
+<a href="staff-orders.html">Orders</a>
+
+<a href="staff-users.html">Students</a>
+
+<a href="staff-reviews.html">Reviews</a>
+
+<a href="login.html" class="logout">Logout</a>
+
+</nav>
+
+</header>
+<div class="dashboard">
+
+<h1 class="title">
+
+👨‍🍳 Staff Dashboard
+
+</h1>
+
+<div class="summary">
+
+<div class="summary-card">
+<h2 id="totalOrders">0</h2>
+<p>Total Orders</p>
+</div>
+
+<div class="summary-card">
+<h2 id="pendingOrders">0</h2>
+<p>Pending</p>
+</div>
+
+<div class="summary-card">
+<h2 id="readyOrders">0</h2>
+<p>Ready</p>
+</div>
+
+</div>
+
+<div id="ordersContainer">
+
+</div>
+
+</div>
+
+<script src="js/staff.js"></script>
+
+</body>
+</html>

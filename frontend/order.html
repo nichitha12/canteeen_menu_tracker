@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Order Food | Smart Canteen</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-utensils"></i>
+<span>Smart Canteen</span>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="student.html">Dashboard</a>
+
+<a href="menu.html">Menu</a>
+
+<a href="order.html">Order Food</a>
+
+<a href="cart.html">
+<i class="fas fa-cart-shopping"></i> Cart
+</a>
+
+<a href="myorders.html">My Orders</a>
+
+<a href="nutrition.html">Nutrition</a>
+
+<a href="reviews.html">Reviews</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="login.html" class="logout">Logout</a>
+
+</nav>
+
+</header><section class="container">
+
+<h1 class="page-title">
+
+Order Your Favorite Food
+
+</h1>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Search Food...">
+
+</div>
+
+<div class="food-grid">
+
+<!-- Card -->
+
+<div class="food-card">
+
+<img src="images/idli.jpg">
+
+<h3>Idli</h3>
+
+<p>Soft Idli with Sambar</p>
+
+<h4>₹40</h4>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<button
+onclick="addToCart('Idli',40)">
+
+Add to Cart
+
+</button>
+
+</div>
+
+<!-- Card -->
+
+<div class="food-card">
+
+<img src="images/dosa.jpg">
+
+<h3>Masala Dosa</h3>
+
+<p>Crispy Dosa</p>
+
+<h4>₹60</h4>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<button
+onclick="addToCart('Masala Dosa',60)">
+
+Add to Cart
+
+</button>
+
+</div>
+
+<!-- Card -->
+
+<div class="food-card">
+
+<img src="images/biryani.jpg">
+
+<h3>Veg Biryani</h3>
+
+<p>Special Lunch</p>
+
+<h4>₹120</h4>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<button
+onclick="addToCart('Veg Biryani',120)">
+
+Add to Cart
+
+</button>
+
+</div>
+
+<!-- Card -->
+
+<div class="food-card">
+
+<img src="images/samosa.jpg">
+
+<h3>Samosa</h3>
+
+<p>Evening Snack</p>
+
+<h4>₹20</h4>
+
+<div class="rating">
+
+★★★★☆
+
+</div>
+
+<button
+onclick="addToCart('Samosa',20)">
+
+Add to Cart
+
+</button>
+
+</div>
+
+<!-- Card -->
+
+<div class="food-card">
+
+<img src="images/tea.jpg">
+
+<h3>Tea</h3>
+
+<p>Hot Tea</p>
+
+<h4>₹15</h4>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<button
+onclick="addToCart('Tea',15)">
+
+Add to Cart
+
+</button>
+
+</div>
+
+<!-- Card -->
+
+<div class="food-card">
+
+<img src="images/meals.jpg">
+
+<h3>Meals</h3>
+
+<p>Rice, Curry & Dal</p>
+
+<h4>₹90</h4>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<button
+onclick="addToCart('Meals',90)">
+
+Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/order.js"></script>
+
+</body>
+</html>

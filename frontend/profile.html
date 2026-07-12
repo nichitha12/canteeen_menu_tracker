@@ -1,0 +1,251 @@
+```html
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profile | Canteen Menu Tracker</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-utensils"></i>
+<span>Smart Canteen</span>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="student.html">Dashboard</a>
+
+<a href="menu.html">Menu</a>
+
+<a href="order.html">Order Food</a>
+
+<a href="cart.html">
+<i class="fas fa-cart-shopping"></i> Cart
+</a>
+
+<a href="myorders.html">My Orders</a>
+
+<a href="nutrition.html">Nutrition</a>
+
+<a href="reviews.html">Reviews</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="login.html" class="logout">Logout</a>
+
+</nav>
+
+</header><section class="hero">
+
+<div class="hero-left">
+
+<h1>
+
+👤 My Profile
+
+</h1>
+
+<p>
+
+Manage your account and track your activity.
+
+</p>
+
+</div>
+
+<div class="profile-pic">
+
+🧑‍🎓
+
+</div>
+
+</section>
+
+<div class="container">
+
+<div class="profile-card">
+
+<h2>
+
+Account Information
+
+</h2>
+
+<div class="info">
+
+<div class="box">
+
+<h3>
+
+Name
+
+</h3>
+
+<p id="name">
+
+Student
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>
+
+Email
+
+</h3>
+
+<p id="email">
+
+student@gmail.com
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+
+<h2>
+
+12
+
+</h2>
+
+<p>
+
+Menus Viewed
+
+</p>
+
+</div>
+
+<div class="stat">
+
+<h2>
+
+5
+
+</h2>
+
+<p>
+
+Reviews Submitted
+
+</p>
+
+</div>
+
+<div class="stat">
+
+<h2>
+
+8
+
+</h2>
+
+<p>
+
+Nutrition Checks
+
+</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button
+
+class="home"
+
+onclick="window.location.href='index.html'">
+
+Go Home
+
+</button>
+
+<button
+
+class="logout"
+
+onclick="logout()">
+
+Logout
+
+</button>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Canteen Menu Tracker | Smart Food Choices
+
+</footer>
+
+<script>
+
+const user=
+
+JSON.parse(
+
+localStorage.getItem("user")
+
+);
+
+if(user){
+
+document.getElementById("name").innerHTML=
+
+user.full_name;
+
+document.getElementById("email").innerHTML=
+
+user.email;
+
+}
+
+function logout(){
+
+localStorage.removeItem(
+
+"user"
+
+);
+
+window.location.href=
+
+"login.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
+```

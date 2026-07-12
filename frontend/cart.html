@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Cart | Smart Canteen</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-utensils"></i>
+<span>Smart Canteen</span>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="student.html">Dashboard</a>
+
+<a href="menu.html">Menu</a>
+
+<a href="order.html">Order Food</a>
+
+<a href="cart.html">
+<i class="fas fa-cart-shopping"></i> Cart
+</a>
+
+<a href="myorders.html">My Orders</a>
+
+<a href="nutrition.html">Nutrition</a>
+
+<a href="reviews.html">Reviews</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="login.html" class="logout">Logout</a>
+
+</nav>
+
+</header>
+<section class="container">
+
+<h1 class="page-title">
+
+🛒 My Cart
+
+</h1>
+
+<div id="cartContainer">
+
+</div>
+
+<div class="cart-summary">
+
+<h2 id="grandTotal">
+
+Grand Total : ₹0
+
+</h2>
+
+<button id="placeOrderBtn" onclick="placeOrder()">
+Place Order
+</button>
+</div>
+
+</section>
+
+<script src="js/cart.js"></script>
+
+</body>
+
+</html>

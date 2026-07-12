@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reviews & Ratings</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-utensils"></i>
+<span>Smart Canteen</span>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="student.html">Dashboard</a>
+
+<a href="menu.html">Menu</a>
+
+<a href="order.html">Order Food</a>
+
+<a href="cart.html">
+<i class="fas fa-cart-shopping"></i> Cart
+</a>
+
+<a href="myorders.html">My Orders</a>
+
+<a href="nutrition.html">Nutrition</a>
+
+<a href="reviews.html" class="active">Reviews</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="login.html" class="logout">Logout</a>
+
+</nav>
+
+</header><div class="review-container">
+
+<div class="review-header">
+
+<h1>⭐ Student Ratings & Reviews</h1>
+
+<p>
+Share your feedback and help improve canteen services.
+</p>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h2>4.7 ⭐</h2>
+<p>Average Rating</p>
+</div>
+
+<div class="stat-card">
+<h2>250+</h2>
+<p>Total Reviews</p>
+</div>
+
+<div class="stat-card">
+<h2>Veg Biryani</h2>
+<p>Top Rated Dish</p>
+</div>
+
+</div>
+
+<div class="review-form">
+
+<h2>Submit Your Review</h2>
+
+<input
+type="text"
+id="studentName"
+placeholder="Student Name">
+
+<select id="dishName">
+<option>Masala Dosa</option>
+<option>Idli</option>
+<option>Veg Biryani</option>
+<option>Chicken Curry</option>
+<option>Fruit Salad</option>
+</select>
+
+<select id="rating">
+<option value="5">⭐⭐⭐⭐⭐ (5)</option>
+<option value="4">⭐⭐⭐⭐ (4)</option>
+<option value="3">⭐⭐⭐ (3)</option>
+<option value="2">⭐⭐ (2)</option>
+<option value="1">⭐ (1)</option>
+</select>
+
+<textarea
+id="reviewText"
+rows="5"
+placeholder="Write your review..."></textarea>
+
+<button onclick="submitReview()">
+Submit Review
+</button>
+
+</div>
+
+<div class="top-rated">
+
+<h2>🏆 Most Loved Dish</h2>
+
+<h3>Veg Biryani</h3>
+
+<p>
+⭐ 4.8 Rating | 250+ Reviews
+</p>
+
+</div>
+
+<h2>Recent Reviews</h2>
+
+<br>
+
+<div class="reviews-grid" id="reviewsContainer">
+
+<div class="review-card">
+<h3>Masala Dosa</h3>
+<p><strong>By:</strong> Rahul</p>
+<p class="rating">⭐⭐⭐⭐⭐</p>
+<p>Crispy and delicious. Freshly prepared.</p>
+</div>
+
+<div class="review-card">
+<h3>Veg Biryani</h3>
+<p><strong>By:</strong> Priya</p>
+<p class="rating">⭐⭐⭐⭐⭐</p>
+<p>Excellent taste and good quantity.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p style="text-align:center;padding:20px;">
+© 2026 Canteen Menu Tracker
+</p>
+
+</footer>
+
+<script>
+
+function submitReview(){
+
+let student =
+document.getElementById("studentName").value;
+
+let dish =
+document.getElementById("dishName").value;
+
+let rating =
+document.getElementById("rating").value;
+
+let review =
+document.getElementById("reviewText").value;
+
+if(student==="" || review===""){
+alert("Please fill all fields");
+return;
+}
+
+let container =
+document.getElementById("reviewsContainer");
+
+container.innerHTML += `
+
+<div class="review-card">
+
+<h3>${dish}</h3>
+
+<p><strong>By:</strong> ${student}</p>
+
+<p class="rating">⭐ ${rating}/5</p>
+
+<p>${review}</p>
+
+</div>
+
+`;
+
+document.getElementById("studentName").value="";
+document.getElementById("reviewText").value="";
+
+alert("Review Submitted Successfully!");
+
+}
+
+</script>
+
+</body>
+</html>

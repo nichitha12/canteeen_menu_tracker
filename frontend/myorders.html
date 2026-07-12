@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Orders | Smart Canteen</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-utensils"></i>
+<span>Smart Canteen</span>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="student.html">Dashboard</a>
+
+<a href="menu.html">Menu</a>
+
+<a href="order.html">Order Food</a>
+
+<a href="cart.html">
+<i class="fas fa-cart-shopping"></i> Cart
+</a>
+
+<a href="myorders.html">My Orders</a>
+
+<a href="nutrition.html">Nutrition</a>
+
+<a href="reviews.html">Reviews</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="login.html" class="logout">Logout</a>
+
+</nav>
+
+</header><div class="container">
+
+<h1 class="page-title">
+
+📦 My Orders
+
+</h1>
+
+<div id="ordersContainer">
+
+</div>
+
+</div>
+
+<script>
+
+let orders=JSON.parse(localStorage.getItem("orders")) || [];
+
+let currentUser =
+JSON.parse(localStorage.getItem("user"));
+
+let container=document.getElementById("ordersContainer");
+
+if(orders.length===0){
+
+container.innerHTML=`
+
+<div class="empty">
+
+<h2>No Orders Found</h2>
+
+<p>You haven't placed any orders yet.</p>
+
+<a href="order.html">
+
+Order Now
+
+</a>
+
+</div>
+
+`;
+
+}else{
+let myOrders = orders;
+
+if(myOrders.length===0){
+
+container.innerHTML=`
+
+<div class="empty">
+
+<h2>No Orders Found</h2>
+
+<a href="order.html">
+
+Order Food
+
+</a>
+
+</div>
+
+`;
+
+}else{
+
+myOrders.reverse().forEach(order=>{
+
+let items="";
+
+order.items.forEach(food=>{
+
+items+=`
+
+<li>
+
+${food.name}
+
+×
+
+${food.quantity}
+
+- ₹${food.price*food.quantity}
+
+</li>
+
+`;
+
+});
+
+let statusClass=order.status.toLowerCase();
+
+container.innerHTML+=`
+
+<div class="order-card">
+
+<div class="order-header">
+
+<div>
+
+<h2>${order.id}</h2>
+
+<p>${order.date}</p>
+
+</div>
+
+<div>
+
+<span class="status ${statusClass}">
+
+${order.status}
+
+</span>
+
+</div>
+
+</div>
+
+<h3>Ordered Items</h3>
+
+<ul class="order-items">
+
+${items}
+
+</ul>
+
+<h3 style="margin-top:20px;">
+
+Total : ₹${order.total}
+
+</h3>
+
+</div>
+
+`;
+
+});
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

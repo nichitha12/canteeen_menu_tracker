@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Smart Canteen | Menu</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-utensils"></i>
+<span>Smart Canteen</span>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="student.html">Dashboard</a>
+
+<a href="menu.html">Menu</a>
+
+<a href="order.html">Order Food</a>
+
+<a href="cart.html">
+<i class="fas fa-cart-shopping"></i> Cart
+</a>
+
+<a href="myorders.html">My Orders</a>
+
+<a href="nutrition.html">Nutrition</a>
+
+<a href="reviews.html">Reviews</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="login.html" class="logout">Logout</a>
+
+</nav>
+
+</header><section class="container">
+
+<h1 class="page-title">
+
+🍽 Today's Menu
+
+</h1>
+
+<div class="search-box">
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="Search Food..."
+
+>
+
+</div>
+
+<div class="filters">
+
+<button onclick="filterFood('all')">
+
+All
+
+</button>
+
+<button onclick="filterFood('breakfast')">
+
+Breakfast
+
+</button>
+
+<button onclick="filterFood('lunch')">
+
+Lunch
+
+</button>
+
+<button onclick="filterFood('snacks')">
+
+Snacks
+
+</button>
+
+<button onclick="filterFood('dinner')">
+
+Dinner
+
+</button>
+
+</div>
+
+<h2 class="meal-title">
+
+🍳 Breakfast
+
+</h2>
+
+<div class="food-grid">
+
+<!-- Food Card -->
+
+<div class="food-card breakfast">
+
+<img src="images/idli.jpg">
+
+<div class="food-content">
+
+<span class="badge">
+
+Breakfast
+
+</span>
+
+<h3>
+
+Idli
+
+</h3>
+
+<p>
+
+Soft Idli with Sambar
+
+</p>
+
+<h4>
+
+₹30
+
+</h4>
+
+<p class="rating">
+
+⭐⭐⭐⭐⭐
+
+</p>
+
+<p style="color:green">
+
+✔ Available
+
+</p>
+
+<button
+
+class="order-btn"
+
+onclick="addToCart('Idli',30)">
+
+🛒 Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Food Card -->
+
+<div class="food-card breakfast">
+
+<img src="images/dosa.jpg">
+
+<div class="food-content">
+
+<span class="badge">
+
+Breakfast
+
+</span>
+
+<h3>
+
+Masala Dosa
+
+</h3>
+
+<p>
+
+Crispy Masala Dosa
+
+</p>
+
+<h4>
+
+₹50
+
+</h4>
+
+<p class="rating">
+
+⭐⭐⭐⭐⭐
+
+</p>
+
+<p style="color:green">
+
+✔ Available
+
+</p>
+
+<button
+
+class="order-btn"
+
+onclick="addToCart('Masala Dosa',50)">
+
+🛒 Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Food Card -->
+
+<div class="food-card breakfast">
+
+<img src="images/poori.jpg">
+
+<div class="food-content">
+
+<span class="badge">
+
+Breakfast
+
+</span>
+
+<h3>
+
+Poori
+
+</h3>
+
+<p>
+
+Poori with Potato Curry
+
+</p>
+
+<h4>
+
+₹40
+
+</h4>
+
+<p class="rating">
+
+⭐⭐⭐⭐
+
+</p>
+
+<p style="color:green">
+
+✔ Available
+
+</p>
+
+<button
+
+class="order-btn"
+
+onclick="addToCart('Poori',40)">
+
+🛒 Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- LUNCH STARTS IN PART 2 -->
+ <!-- ===========================
+LUNCH
+=========================== -->
+
+<h2 class="meal-title">
+
+🍽 Lunch
+
+</h2>
+
+<div class="food-grid">
+
+<div class="food-card lunch">
+
+<img src="images/meals.jpg" alt="Veg Meals">
+
+<div class="food-content">
+
+<span class="badge">Lunch</span>
+
+<h3>Veg Meals</h3>
+
+<p>Rice, Dal, Curry & Curd</p>
+
+<h4>₹90</h4>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Veg Meals',90)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="food-card lunch">
+
+<img src="images/biryani.jpg" alt="Veg Biryani">
+
+<div class="food-content">
+
+<span class="badge">Lunch</span>
+
+<h3>Veg Biryani</h3>
+
+<p>Special Veg Dum Biryani</p>
+
+<h4>₹120</h4>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Veg Biryani',120)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="food-card lunch">
+
+<img src="images/chicken.jpg" alt="Chicken Curry">
+
+<div class="food-content">
+
+<span class="badge">Lunch</span>
+
+<h3>Chicken Curry</h3>
+
+<p>Chicken Curry with Rice</p>
+
+<h4>₹150</h4>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Chicken Curry',150)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===========================
+SNACKS
+=========================== -->
+
+<h2 class="meal-title">
+
+☕ Snacks
+
+</h2>
+
+<div class="food-grid">
+
+<div class="food-card snacks">
+
+<img src="images/samosa.jpg" alt="Samosa">
+
+<div class="food-content">
+
+<span class="badge">Snacks</span>
+
+<h3>Samosa</h3>
+
+<p>Crispy Veg Samosa</p>
+
+<h4>₹20</h4>
+
+<p class="rating">⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Samosa',20)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="food-card snacks">
+
+<img src="images/puffs.jpg" alt="Veg Puff">
+
+<div class="food-content">
+
+<span class="badge">Snacks</span>
+
+<h3>Veg Puff</h3>
+
+<p>Fresh Bakery Puff</p>
+
+<h4>₹25</h4>
+
+<p class="rating">⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Veg Puff',25)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="food-card snacks">
+
+<img src="images/tea.jpg" alt="Tea">
+
+<div class="food-content">
+
+<span class="badge">Beverage</span>
+
+<h3>Tea</h3>
+
+<p>Hot Tea</p>
+
+<h4>₹15</h4>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Tea',15)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===========================
+DINNER
+=========================== -->
+
+<h2 class="meal-title">
+
+🌙 Dinner
+
+</h2>
+
+<div class="food-grid">
+
+<div class="food-card dinner">
+
+<img src="images/friedrice.jpg" alt="Fried Rice">
+
+<div class="food-content">
+
+<span class="badge">Dinner</span>
+
+<h3>Veg Fried Rice</h3>
+
+<p>Hot Veg Fried Rice</p>
+
+<h4>₹80</h4>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Veg Fried Rice',80)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="food-card dinner">
+
+<img src="images/chapati.jpg" alt="Chapati">
+
+<div class="food-content">
+
+<span class="badge">Dinner</span>
+
+<h3>Chapati Curry</h3>
+
+<p>Chapati with Curry</p>
+
+<h4>₹70</h4>
+
+<p class="rating">⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Chapati Curry',70)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="food-card dinner">
+
+<img src="images/curdrice.jpg" alt="Curd Rice">
+
+<div class="food-content">
+
+<span class="badge">Dinner</span>
+
+<h3>Curd Rice</h3>
+
+<p>Fresh Curd Rice</p>
+
+<h4>₹60</h4>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<p style="color:green;">✔ Available</p>
+
+<button class="order-btn"
+onclick="addToCart('Curd Rice',60)">
+🛒 Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Today's Special -->
+
+<section class="popular">
+
+<h2>🔥 Today's Special Combo</h2>
+
+<h3>Veg Biryani + Cool Drink</h3>
+
+<p>Only ₹130</p>
+
+</section>
+
+<!-- Floating Cart -->
+
+<a href="cart.html" class="floating-cart">
+
+🛒
+
+</a>
+
+<footer>
+
+<p>
+
+© 2026 Smart Canteen | Developed by Pravalika
+
+</p>
+
+</footer>
+
+<script src="js/order.js"></script>
+
+</body>
+
+</html>
